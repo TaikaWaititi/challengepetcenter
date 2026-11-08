@@ -13,7 +13,7 @@ PetCenter é uma API REST para acompanhar a saúde, o humor e a rotina dos pets.
 | API em nuvem | [Página inicial e Build ID](https://app-petcenter-rm564939-sprint4.azurewebsites.net/) |
 | Swagger em nuvem | [Swagger UI](https://app-petcenter-rm564939-sprint4.azurewebsites.net/swagger-ui.html) |
 | OpenAPI | [Especificação JSON](https://app-petcenter-rm564939-sprint4.azurewebsites.net/api-docs) |
-| Vídeo YouTube | **Link pendente.** |
+| Vídeo YouTube | [Especificação JSON](https://youtu.be/Z8HW-IaDnzo?si=_T2ZO95Poc6Lw5FP) |
 
 ## Equipe e professor
 
@@ -139,8 +139,6 @@ O segundo comando inicia o agente se estiver parado. Para reconstrução/registr
 
 ## Evidências de validação
 
-Validação em **04/11/2026**, anterior a esta revisão de documentação:
-
 | Evidência | Resultado |
 |---|---|
 | [CI 8 — ci-20261104.6](https://dev.azure.com/Sprint4fiap/65b112f9-8fca-499e-93fc-86127fc2f2f6/_build/results?buildId=8) | Succeeded, motivo individualCI, nove testes aprovados e artefato publicado |
@@ -180,23 +178,6 @@ O script executa SQLPlus no Oracle da **VM Azure**, sem expor senha nem abrir a 
 | Excluir | O SELECT pelo mesmo ID retorna zero linhas |
 
 O SELECT de cada etapa permite verificar a persistência no banco, além das respostas HTTP. O roteiro limpa pet e usuário ao concluir com sucesso; se interrompido, consultar os IDs exibidos antes de repetir.
-
-## Correspondência com o enunciado
-
-Referência: páginas físicas 48–55 do Challenge 2026, capítulo DevOps Tools & Cloud Computing, Entrega 4.
-
-| Requisito | Documentação/evidência |
-|---|---|
-| p.48 — Java, banco em nuvem e Azure DevOps/Azure | Descrição, stack, arquitetura e links |
-| p.49, item 1 — solução e stack | Abertura e tabela de tecnologias |
-| p.49, item 2 — arquitetura, personas, ferramentas e conexões | Diagrama e fluxo numerado 1–10 |
-| p.49, item 3 — banco permitido em nuvem | Oracle em contêiner na VM Azure e SELECTs |
-| p.49, item 4; p.50, item 5 — projeto e Basic do professor | Configuração do projeto e equipe |
-| p.50, item 6, regras I–VII — repositório, gatilhos, segredos, testes, artefato e deploy | YAMLs, tasks e evidências CI 8/CD 9 |
-| p.52 — persistência das operações CRUD | Comandos REST e SELECTs na nuvem; execução verificada no relatório técnico |
-| p.48 — PDF com integrantes/turmas e links | Orientações de submissão abaixo |
-
-A descrição, a stack e o diagrama atendem aos itens documentais da p.49. As configurações e evidências técnicas complementam esses itens; o vídeo e o PDF final são entregáveis separados.
 
 ## Desenvolvimento local opcional e testes
 
@@ -240,14 +221,3 @@ bash scripts/ci/test-oracle.sh
 ```
 
 Localmente o script usa porta livre; no agente, a rede Docker petcenter-ci. Relatórios: target/surefire-reports e target/failsafe-reports.
-
-## Submissão e documentação complementar
-
-O **PDF final deve conter somente** nome completo, RM e turma de cada integrante e links GitHub, YouTube e Azure DevOps. Descrição, stack, arquitetura e instruções estão neste README.
-
-- [Guia operacional e recursos Azure](docs/ENTREGA4_DEVOPS.md).
-- [Verificação prática dos comandos e acessos deste README](docs/VERIFICACAO_README.md).
-- [Arquivos alterados, razões e etapas do PDF](docs/ALTERACOES_SPRINT4.md).
-- [Diagrama completo](docs/arquitetura-sprint4.svg).
-
-Os relatos anteriores de preparação, testes manuais e migração são históricos. A documentação ativa é este README e o guia operacional. Os requisitos próprios das outras disciplinas devem ser demonstrados em suas entregas correspondentes.
